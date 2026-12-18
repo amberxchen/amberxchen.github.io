@@ -19,6 +19,10 @@ main:
   # - title: "Talks"           # re-enable once real talk entries are added
   #   url: /talks/
 
+  - title: "Services"
+    url: /services/
+
+
   - title: "CV"
     url: /cv/
 
